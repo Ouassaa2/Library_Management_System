@@ -1,3 +1,4 @@
+"""REST API for the Library Management System."""
 
 import json
 import logging
@@ -7,9 +8,9 @@ from flask import Flask, jsonify
 
 app = Flask(__name__)
 
-log_file_name='appLog.log'
+LOG_FILE_NAME='appLog.log'
 # Configure logging to record application events.
-logging.basicConfig(filename=log_file_name,
+logging.basicConfig(filename=LOG_FILE_NAME,
     level=logging.INFO,
     format="%(asctime)s - %(levelname)s - %(message)s",
 )
