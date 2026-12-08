@@ -22,6 +22,7 @@ BOOKS_FILE = Path(__file__).resolve().parent / "books.txt"
 
 @app.route("/health", methods=["GET"])
 def health():
+    """Return the health status of the application."""
     return jsonify({"status": "healthy"}), 200
 
 @app.route("/books", methods=["GET"])
